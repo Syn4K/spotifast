@@ -10,13 +10,13 @@ permissions:
 jobs:
   build:
     name: Preview (${{ matrix.os }})
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/preview-1214'
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [windows-latest]
     env:
       CMAKE_GENERATOR: Ninja
     steps:
